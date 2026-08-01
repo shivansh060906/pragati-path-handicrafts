@@ -52,12 +52,6 @@ export default function GalleryCard({
                         {description}
                     </p>
                 </div>
-
-                <div className="h-px w-full bg-base-300" />
-
-                <div className="font-semibold text-base-content">
-                    {artist || "Unknown Artist"}
-                </div>
             </CutoutCardContent>
         </CutoutCard>
     );
