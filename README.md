@@ -1,5 +1,7 @@
 # How to edit / add / remove items from the website
 
+URL:  https://pragati-path-handicrafts.vercel.app/
+
 ---
 
 ## Homepage
